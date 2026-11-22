@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-11-21",
-    "generated_at_utc": "2026-11-21T04:19:42.942802+00:00",
+    "date": "2026-11-22",
+    "generated_at_utc": "2026-11-22T03:32:15.469347+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Tech stock sell-off drags markets down as Anthropic shares slide",
-        "summary": "Pressures weighed on US markets, with the S&amp;P 500 and the Dow Jones Industrial Average pushed into correction territory."
+        "headline": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
+        "summary": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine."
       },
       {
-        "headline": "UK to explore even closer ties with EU after agreeing deal, says Burnham",
-        "summary": "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme."
+        "headline": "Russia-bound ship attacked in Gulf of Finland",
+        "summary": "Finnish defence forces say that Ukraine was likely behind the drone attack on the vessel."
       },
       {
-        "headline": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
-        "summary": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow."
+        "headline": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
+        "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
       },
       {
-        "headline": "French police officers sentenced for beating of music producer Michel Zecler",
-        "summary": "The court has upheld the 2020 beating of the black music producer as an aggravated circumstance of racism."
+        "headline": "Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out",
+        "summary": "Fausto Isidro \"Chapo Idisro\" Meza Flores, who is accused of drug trafficking and torture, is detained after gun fight with authorities."
       },
       {
-        "headline": "In a year of AI solving maths problems, Anthropic may have just solved the biggest",
-        "summary": "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time."
+        "headline": "FBI reportedly investigating apparent hack of its criminal database",
+        "summary": "The National Crime Information Center database is used by federal and local law enforcement to share information."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 55831,
-        "24h_change": -9.52925882256558
+        "price": 59269,
+        "24h_change": 2.3445307608440014
       },
       "ETH_USD": {
-        "price": 1554.42,
-        "24h_change": -10.291700791723061
+        "price": 1660.07,
+        "24h_change": 4.031387768434627
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Hurried Announcement: Alessandro Masullo GRH",
-        "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/"
+        "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+        "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib"
       },
       {
-        "title": "Inkling 2 Mini",
-        "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        "title": "Lean verification of the Riemann Hypothesis",
+        "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
       },
       {
-        "title": "Levent Alp\u00f6ge claims proof of the Generalized Riemann Hypothesis [pdf]",
-        "url": "https://alpo.ge/remark.pdf"
+        "title": "Inkling-2-Mini in 5.4 GB Memory",
+        "url": "https://github.com/ShinMegamiBoson/lookatmyquant"
       },
       {
-        "title": "NINLIVE: The Nine Inch Nails live archive",
-        "url": "https://ninlive.com/"
+        "title": "Data Processing Incidents on Inference Providers",
+        "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
       },
       {
-        "title": "We promoted developers into architects without informing them",
-        "url": "https://manidoraisamy.com/developer-to-architect.html"
+        "title": "Leonida \u2013 PC Recompilation of the Xbox Version of GTA 6",
+        "url": "https://github.com/ItsNotRexed/Leonida"
       }
     ]
   }
