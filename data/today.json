@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-11-23",
-    "generated_at_utc": "2026-11-23T04:05:35.288087+00:00",
+    "date": "2026-11-24",
+    "generated_at_utc": "2026-11-24T07:07:56.481867+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "COP31 fails to reach major climate deal as talks expose deep divisions",
-        "summary": "Hopes for an agreement on tackling climate change collapsed after a row about mentioning fossil fuels"
+        "headline": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
+        "summary": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value."
       },
       {
-        "headline": "What's next after no deal at COP31 climate talks?",
-        "summary": "The talks have been the longest-running in the summit's history, with negotiations breaking down two days after they had been due to end."
+        "headline": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
+        "summary": "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public."
       },
       {
-        "headline": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say",
-        "summary": "Nine people are dead in the attack, with rescue efforts ongoing to find those still missing from the residential building."
+        "headline": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
+        "summary": "German media said Russia planned to launch a satellite with a nuclear warhead into space in coming weeks."
       },
       {
-        "headline": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-        "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated."
+        "headline": "India's 'cockroach' party leader says he was stopped from flying to UK",
+        "summary": "Saurav Das said that immigration authorities at Delhi airport told him that his passport had been \"flagged\"."
       },
       {
-        "headline": "Burnham to tell MPs 'landmark' EU deal could make next decade 'much better'",
-        "summary": "The prime minister will tell MPs the deal agreed on Friday is a \"choice between a broken status quo or change\"."
+        "headline": "What strike on Russian ship in Libya says about spread of Ukraine war",
+        "summary": "Ukraine's sinking of a Russian battleship at a port in Libya raises the stakes of the war a notch, writes Frank Gardner."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 61220,
-        "24h_change": 2.952808962542195
+        "price": 60477,
+        "24h_change": -1.5967575859299699
       },
       "ETH_USD": {
-        "price": 1730.9,
-        "24h_change": 4.083975885330431
+        "price": 1699.02,
+        "24h_change": -1.4416865325354722
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-        "url": "https://spelunkr.tv"
+        "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
+        "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html"
       },
       {
-        "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-        "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"
+        "title": "Nvidia Reinstates Jensen Huang as CEO",
+        "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
       },
       {
-        "title": "Masullo on the Riemann Hypothesis",
-        "url": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/"
+        "title": "Ladybird is now in alpha",
+        "url": "https://ladybird.org/posts/alpha/"
       },
       {
-        "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-        "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
+        "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+        "url": "https://stalw.art/blog/microsoft-exchange-replacement/"
       },
       {
-        "title": "Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
-        "url": "https://apnews.com/article/sudan-antiquities-nubia-cathedral-1b16f67da881ee5592de4481ee55c527"
+        "title": "Drone Maps of Salvage Yards",
+        "url": "https://salvageyarddrone.wordpress.com/"
       }
     ]
   }
