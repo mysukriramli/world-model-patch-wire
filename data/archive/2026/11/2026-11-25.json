@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-11-25",
+    "generated_at_utc": "2026-11-25T05:42:32.964234+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "US attorney general dodges questions about Nvidia investigation",
+        "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement."
+      },
+      {
+        "headline": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
+        "summary": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia."
+      },
+      {
+        "headline": "Kilmar \u00c1brego Garc\u00eda leaving US for Spain, ending Trump deportation battle",
+        "summary": "His deportation to El Salvador and return to the US became a flash point in the debate over President Donald Trump's immigration agenda."
+      },
+      {
+        "headline": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
+        "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged."
+      },
+      {
+        "headline": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
+        "summary": "The verdict follows a months-long trial in New York."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 58957,
+        "24h_change": -2.783599256058841
+      },
+      "ETH_USD": {
+        "price": 1651.83,
+        "24h_change": -3.192334093729806
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Matrix Multiplication is \u0398(n^2.25) [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+      },
+      {
+        "title": "Button Sounds \u2013 collection of professionally-recorded button clicks and presses",
+        "url": "https://buttons.joshwcomeau.com/"
+      },
+      {
+        "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+        "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F"
+      },
+      {
+        "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+        "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being"
+      },
+      {
+        "title": "I've been drinking wine in my kitchen",
+        "url": "https://scottaaronson.blog/?p=10362"
+      }
+    ]
+  }
+}

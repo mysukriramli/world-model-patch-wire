@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-11-24",
-    "generated_at_utc": "2026-11-24T07:07:56.481867+00:00",
+    "date": "2026-11-25",
+    "generated_at_utc": "2026-11-25T05:42:32.964234+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-        "summary": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value."
+        "headline": "US attorney general dodges questions about Nvidia investigation",
+        "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement."
       },
       {
-        "headline": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-        "summary": "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public."
+        "headline": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
+        "summary": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia."
       },
       {
-        "headline": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-        "summary": "German media said Russia planned to launch a satellite with a nuclear warhead into space in coming weeks."
+        "headline": "Kilmar \u00c1brego Garc\u00eda leaving US for Spain, ending Trump deportation battle",
+        "summary": "His deportation to El Salvador and return to the US became a flash point in the debate over President Donald Trump's immigration agenda."
       },
       {
-        "headline": "India's 'cockroach' party leader says he was stopped from flying to UK",
-        "summary": "Saurav Das said that immigration authorities at Delhi airport told him that his passport had been \"flagged\"."
+        "headline": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
+        "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged."
       },
       {
-        "headline": "What strike on Russian ship in Libya says about spread of Ukraine war",
-        "summary": "Ukraine's sinking of a Russian battleship at a port in Libya raises the stakes of the war a notch, writes Frank Gardner."
+        "headline": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
+        "summary": "The verdict follows a months-long trial in New York."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 60477,
-        "24h_change": -1.5967575859299699
+        "price": 58957,
+        "24h_change": -2.783599256058841
       },
       "ETH_USD": {
-        "price": 1699.02,
-        "24h_change": -1.4416865325354722
+        "price": 1651.83,
+        "24h_change": -3.192334093729806
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
-        "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html"
+        "title": "Matrix Multiplication is \u0398(n^2.25) [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
       },
       {
-        "title": "Nvidia Reinstates Jensen Huang as CEO",
-        "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+        "title": "Button Sounds \u2013 collection of professionally-recorded button clicks and presses",
+        "url": "https://buttons.joshwcomeau.com/"
       },
       {
-        "title": "Ladybird is now in alpha",
-        "url": "https://ladybird.org/posts/alpha/"
+        "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+        "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F"
       },
       {
-        "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
-        "url": "https://stalw.art/blog/microsoft-exchange-replacement/"
+        "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+        "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being"
       },
       {
-        "title": "Drone Maps of Salvage Yards",
-        "url": "https://salvageyarddrone.wordpress.com/"
+        "title": "I've been drinking wine in my kitchen",
+        "url": "https://scottaaronson.blog/?p=10362"
       }
     ]
   }
