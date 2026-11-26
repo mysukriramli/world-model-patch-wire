@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-11-25",
-    "generated_at_utc": "2026-11-25T05:42:32.964234+00:00",
+    "date": "2026-11-26",
+    "generated_at_utc": "2026-11-26T05:30:45.063636+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "US attorney general dodges questions about Nvidia investigation",
-        "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement."
+        "headline": "US announces new tariffs on host of countries including China",
+        "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU."
       },
       {
-        "headline": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
-        "summary": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia."
+        "headline": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
+        "summary": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago"
       },
       {
-        "headline": "Kilmar \u00c1brego Garc\u00eda leaving US for Spain, ending Trump deportation battle",
-        "summary": "His deportation to El Salvador and return to the US became a flash point in the debate over President Donald Trump's immigration agenda."
+        "headline": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
+        "summary": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital."
       },
       {
-        "headline": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-        "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged."
+        "headline": "Has global jihadism failed, or is it simply changing shape?",
+        "summary": "Jihadist groups appear to be focusing on local issues rather than global terror. Does it signify a real change?"
       },
       {
-        "headline": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
-        "summary": "The verdict follows a months-long trial in New York."
+        "headline": "Israeli judges recommend dropping most serious charges against Netanyahu",
+        "summary": "The Israeli PM says his trial should end after judges said there was little chance of conviction in one of three cases."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 58957,
-        "24h_change": -2.783599256058841
+        "price": 60959,
+        "24h_change": 3.195870347978484
       },
       "ETH_USD": {
-        "price": 1651.83,
-        "24h_change": -3.192334093729806
+        "price": 1699.72,
+        "24h_change": 2.5985271794494054
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Matrix Multiplication is \u0398(n^2.25) [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+        "title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
+        "url": "https://scottaaronson.blog/?p=10379"
       },
       {
-        "title": "Button Sounds \u2013 collection of professionally-recorded button clicks and presses",
-        "url": "https://buttons.joshwcomeau.com/"
+        "title": "1Password Security Incident",
+        "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
       },
       {
-        "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-        "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F"
+        "title": "Much shorter version of GRH Lean verification from Anthropic",
+        "url": "https://github.com/lsernau/grh-lean"
       },
       {
-        "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-        "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being"
+        "title": "The Great Automatic Grammatizator (By Roald Dahl), 1954 [pdf]",
+        "url": "https://gwern.net/doc/fiction/science-fiction/1953-dahl-thegreatautomaticgrammatizator.pdf"
       },
       {
-        "title": "I've been drinking wine in my kitchen",
-        "url": "https://scottaaronson.blog/?p=10362"
+        "title": "Tell HN: Lots of Ask HNs again",
+        "url": "HN"
       }
     ]
   }
