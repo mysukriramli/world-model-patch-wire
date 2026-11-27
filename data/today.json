@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-11-26",
-    "generated_at_utc": "2026-11-26T05:30:45.063636+00:00",
+    "date": "2026-11-27",
+    "generated_at_utc": "2026-11-27T05:26:05.962743+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "US announces new tariffs on host of countries including China",
-        "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU."
+        "headline": "US too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC",
+        "summary": "Ukraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend."
       },
       {
-        "headline": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
-        "summary": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago"
+        "headline": "Major Thanksgiving storm brings flooding, flight delays across US",
+        "summary": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding."
       },
       {
-        "headline": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-        "summary": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital."
+        "headline": "Watch: Roofs torn off and streets under water as severe weather hits US",
+        "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins."
       },
       {
-        "headline": "Has global jihadism failed, or is it simply changing shape?",
-        "summary": "Jihadist groups appear to be focusing on local issues rather than global terror. Does it signify a real change?"
+        "headline": "New Zealand's ruling coalition falls short of parliamentary majority by one seat",
+        "summary": "The right-leaning ruling bloc led by the National Party has fallen short of the majority needed to govern."
       },
       {
-        "headline": "Israeli judges recommend dropping most serious charges against Netanyahu",
-        "summary": "The Israeli PM says his trial should end after judges said there was little chance of conviction in one of three cases."
+        "headline": "German boat dealer suspected of supplying Channel smuggling gangs, BBC finds",
+        "summary": "Nearly a third of crossings in early 2026 allegedly involved boats or engines from the German man's firm."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 60959,
-        "24h_change": 3.195870347978484
+        "price": 61663,
+        "24h_change": 1.2111403527980176
       },
       "ETH_USD": {
-        "price": 1699.72,
-        "24h_change": 2.5985271794494054
+        "price": 1743.57,
+        "24h_change": 2.619934769764112
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
-        "url": "https://scottaaronson.blog/?p=10379"
+        "title": "Hard Drive pricing has gotten bad",
+        "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/"
       },
       {
-        "title": "1Password Security Incident",
-        "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+        "title": "AI made self-hosting fun again",
+        "url": "https://janlukas.blog/posts/ai-self-hosting"
       },
       {
-        "title": "Much shorter version of GRH Lean verification from Anthropic",
-        "url": "https://github.com/lsernau/grh-lean"
+        "title": "\"What's Claude's Fursona?\" and Other Questions",
+        "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/"
       },
       {
-        "title": "The Great Automatic Grammatizator (By Roald Dahl), 1954 [pdf]",
-        "url": "https://gwern.net/doc/fiction/science-fiction/1953-dahl-thegreatautomaticgrammatizator.pdf"
+        "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
+        "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/"
       },
       {
-        "title": "Tell HN: Lots of Ask HNs again",
-        "url": "HN"
+        "title": "YouTube Ad Punisher \u2013 Auto-reloads YouTube pages when an ad plays",
+        "url": "https://github.com/antonpictures/youtube-punisher"
       }
     ]
   }
