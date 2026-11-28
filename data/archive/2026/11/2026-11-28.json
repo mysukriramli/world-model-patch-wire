@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-11-28",
+    "generated_at_utc": "2026-11-28T05:01:20.362382+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
+        "summary": "Prime Minister Pedro S\u00e1nchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
+      },
+      {
+        "headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+        "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
+      },
+      {
+        "headline": "Eight killed in Peruvian military helicopter crash",
+        "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking."
+      },
+      {
+        "headline": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
+        "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions."
+      },
+      {
+        "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+        "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 59946,
+        "24h_change": -2.3375269929678035
+      },
+      "ETH_USD": {
+        "price": 1661.64,
+        "24h_change": -4.024288951640533
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+      },
+      {
+        "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+        "url": "https://unkernel.dev"
+      },
+      {
+        "title": "The Balatro Timeline",
+        "url": "https://localthunk.com/blog/balatro-timeline-3aarh"
+      },
+      {
+        "title": "GPT 6.2 Astra Solves a Historical Mystery",
+        "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+      },
+      {
+        "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+        "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+      }
+    ]
+  }
+}

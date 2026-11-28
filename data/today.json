@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-11-27",
-    "generated_at_utc": "2026-11-27T05:26:05.962743+00:00",
+    "date": "2026-11-28",
+    "generated_at_utc": "2026-11-28T05:01:20.362382+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "US too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC",
-        "summary": "Ukraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend."
+        "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
+        "summary": "Prime Minister Pedro S\u00e1nchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
       },
       {
-        "headline": "Major Thanksgiving storm brings flooding, flight delays across US",
-        "summary": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding."
+        "headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+        "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
       },
       {
-        "headline": "Watch: Roofs torn off and streets under water as severe weather hits US",
-        "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins."
+        "headline": "Eight killed in Peruvian military helicopter crash",
+        "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking."
       },
       {
-        "headline": "New Zealand's ruling coalition falls short of parliamentary majority by one seat",
-        "summary": "The right-leaning ruling bloc led by the National Party has fallen short of the majority needed to govern."
+        "headline": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
+        "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions."
       },
       {
-        "headline": "German boat dealer suspected of supplying Channel smuggling gangs, BBC finds",
-        "summary": "Nearly a third of crossings in early 2026 allegedly involved boats or engines from the German man's firm."
+        "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+        "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 61663,
-        "24h_change": 1.2111403527980176
+        "price": 59946,
+        "24h_change": -2.3375269929678035
       },
       "ETH_USD": {
-        "price": 1743.57,
-        "24h_change": 2.619934769764112
+        "price": 1661.64,
+        "24h_change": -4.024288951640533
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Hard Drive pricing has gotten bad",
-        "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/"
+        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
       },
       {
-        "title": "AI made self-hosting fun again",
-        "url": "https://janlukas.blog/posts/ai-self-hosting"
+        "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+        "url": "https://unkernel.dev"
       },
       {
-        "title": "\"What's Claude's Fursona?\" and Other Questions",
-        "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/"
+        "title": "The Balatro Timeline",
+        "url": "https://localthunk.com/blog/balatro-timeline-3aarh"
       },
       {
-        "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-        "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/"
+        "title": "GPT 6.2 Astra Solves a Historical Mystery",
+        "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
       },
       {
-        "title": "YouTube Ad Punisher \u2013 Auto-reloads YouTube pages when an ad plays",
-        "url": "https://github.com/antonpictures/youtube-punisher"
+        "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+        "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
       }
     ]
   }
