@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-11-29",
+    "generated_at_utc": "2026-11-29T03:59:15.808098+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+        "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel."
+      },
+      {
+        "headline": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+      },
+      {
+        "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+      },
+      {
+        "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+        "summary": "The legal row comes as global backlash against data centres grows over environmental concerns."
+      },
+      {
+        "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 59257,
+        "24h_change": -1.1052494759742504
+      },
+      "ETH_USD": {
+        "price": 1642.58,
+        "24h_change": -1.2659283965368635
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+      },
+      {
+        "title": "Audible removes download option for purchased audiobooks",
+        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+      },
+      {
+        "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+        "url": "https://www.attentionshoppers.net/"
+      },
+      {
+        "title": "The importance of understanding what the fuck is going on",
+        "url": "https://blog.jsbarretto.com/post/understanding"
+      },
+      {
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://tinysfo.com/"
+      }
+    ]
+  }
+}

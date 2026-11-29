@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-11-28",
-    "generated_at_utc": "2026-11-28T05:01:20.362382+00:00",
+    "date": "2026-11-29",
+    "generated_at_utc": "2026-11-29T03:59:15.808098+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
-        "summary": "Prime Minister Pedro S\u00e1nchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
+        "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+        "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel."
       },
       {
-        "headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-        "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
+        "headline": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
       },
       {
-        "headline": "Eight killed in Peruvian military helicopter crash",
-        "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking."
+        "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
       },
       {
-        "headline": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-        "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions."
+        "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+        "summary": "The legal row comes as global backlash against data centres grows over environmental concerns."
       },
       {
-        "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-        "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
+        "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 59946,
-        "24h_change": -2.3375269929678035
+        "price": 59257,
+        "24h_change": -1.1052494759742504
       },
       "ETH_USD": {
-        "price": 1661.64,
-        "24h_change": -4.024288951640533
+        "price": 1642.58,
+        "24h_change": -1.2659283965368635
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872"
       },
       {
-        "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-        "url": "https://unkernel.dev"
+        "title": "Audible removes download option for purchased audiobooks",
+        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
       },
       {
-        "title": "The Balatro Timeline",
-        "url": "https://localthunk.com/blog/balatro-timeline-3aarh"
+        "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+        "url": "https://www.attentionshoppers.net/"
       },
       {
-        "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+        "title": "The importance of understanding what the fuck is going on",
+        "url": "https://blog.jsbarretto.com/post/understanding"
       },
       {
-        "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-        "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://tinysfo.com/"
       }
     ]
   }
