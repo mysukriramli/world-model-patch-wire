@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-11-30",
+    "generated_at_utc": "2026-11-30T04:33:20.914861+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+        "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
+      },
+      {
+        "headline": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+        "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class."
+      },
+      {
+        "headline": "Kim Jong Un to visit China, says state media",
+        "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
+      },
+      {
+        "headline": "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
+        "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
+      },
+      {
+        "headline": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 60184,
+        "24h_change": 1.5060562079402842
+      },
+      "ETH_USD": {
+        "price": 1671.29,
+        "24h_change": 1.7892890646637434
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+      },
+      {
+        "title": "Post-Quantum Encryption Adoption",
+        "url": "https://radar.cloudflare.com/post-quantum"
+      },
+      {
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
+      },
+      {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+      },
+      {
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-11-29",
-    "generated_at_utc": "2026-11-29T03:59:15.808098+00:00",
+    "date": "2026-11-30",
+    "generated_at_utc": "2026-11-30T04:33:20.914861+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-        "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel."
+        "headline": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+        "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
       },
       {
-        "headline": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-        "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+        "headline": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+        "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class."
       },
       {
-        "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-        "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+        "headline": "Kim Jong Un to visit China, says state media",
+        "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
       },
       {
-        "headline": "Google halts 'illegal construction' of Belgian AI data centre",
-        "summary": "The legal row comes as global backlash against data centres grows over environmental concerns."
+        "headline": "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
+        "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
       },
       {
-        "headline": "Argentina's bid to stop Falklands oil drilling rejected",
-        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+        "headline": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 59257,
-        "24h_change": -1.1052494759742504
+        "price": 60184,
+        "24h_change": 1.5060562079402842
       },
       "ETH_USD": {
-        "price": 1642.58,
-        "24h_change": -1.2659283965368635
+        "price": 1671.29,
+        "24h_change": 1.7892890646637434
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "PocketBase has moved off GitHub",
-        "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
       },
       {
-        "title": "Audible removes download option for purchased audiobooks",
-        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+        "title": "Post-Quantum Encryption Adoption",
+        "url": "https://radar.cloudflare.com/post-quantum"
       },
       {
-        "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-        "url": "https://www.attentionshoppers.net/"
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
       },
       {
-        "title": "The importance of understanding what the fuck is going on",
-        "url": "https://blog.jsbarretto.com/post/understanding"
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
       },
       {
-        "title": "Show HN: I made a tiny live replica of SFO",
-        "url": "https://tinysfo.com/"
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/"
       }
     ]
   }
