@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-01",
+    "generated_at_utc": "2026-12-01T12:21:50.812528+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+        "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\"."
+      },
+      {
+        "headline": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+        "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June."
+      },
+      {
+        "headline": "French mother sentenced to 16 years for role as IS propagandist",
+        "summary": "\u00c9milie K\u00f6nig admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris."
+      },
+      {
+        "headline": "Los Angeles braces for 'life-threatening' storms and flash floods",
+        "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
+      },
+      {
+        "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+        "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 61246,
+        "24h_change": 3.4394686228536626
+      },
+      "ETH_USD": {
+        "price": 1710.36,
+        "24h_change": 3.7102306329555033
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Bob's Company",
+        "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
+      },
+      {
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "url": "https://cirg.org/statements/1/"
+      },
+      {
+        "title": "Show HN: A GUI for polishing the text your coding agent writes",
+        "url": "https://draftmux.raine.dev/"
+      },
+      {
+        "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+        "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
+      },
+      {
+        "title": "Baggins End",
+        "url": "https://www.bagginsend.net/"
+      }
+    ]
+  }
+}
