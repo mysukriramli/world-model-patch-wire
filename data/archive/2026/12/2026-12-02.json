@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-02",
+    "generated_at_utc": "2026-12-02T18:35:52.675737+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Rubio warns Ukraine war risks spreading into other countries",
+        "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
+      },
+      {
+        "headline": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+        "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say."
+      },
+      {
+        "headline": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+        "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility."
+      },
+      {
+        "headline": "US considering new Arctic strategy that would push allies to ramp up security spending",
+        "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+      },
+      {
+        "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+        "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 59321,
+        "24h_change": -2.048665442308694
+      },
+      "ETH_USD": {
+        "price": 1662.54,
+        "24h_change": -1.3052113361276234
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      },
+      {
+        "title": "Laravel Go",
+        "url": "https://github.com/laravel/go"
+      },
+      {
+        "title": "Subminute CI",
+        "url": "https://engineering.moab.com/posts/subminute-ci/"
+      },
+      {
+        "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+        "url": "https://deepmind.google/models/gemma/cellgemma/"
+      },
+      {
+        "title": "Ask HN: Who is hiring? (December 2026)",
+        "url": "HN"
+      }
+    ]
+  }
+}
