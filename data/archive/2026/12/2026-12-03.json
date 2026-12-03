@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-03",
+    "generated_at_utc": "2026-12-03T22:20:57.968264+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns."
+      },
+      {
+        "headline": "Tech companies issue urgent call for advanced security over AI threat",
+        "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
+      },
+      {
+        "headline": "Carney abandons 2030 climate target as his major projects bill advances",
+        "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
+      },
+      {
+        "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+        "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases."
+      },
+      {
+        "headline": "Ethiopia backs plans for Prime Minister Abiy to become president",
+        "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 53902,
+        "24h_change": -9.167151532208814
+      },
+      "ETH_USD": {
+        "price": 1643.2,
+        "24h_change": -1.1438838879785138
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Prelude 9B open European model",
+        "url": "https://openeurollm.eu/blog/prelude-announcement"
+      },
+      {
+        "title": "Redmond WA Police secretly implemented AI mass surveillance",
+        "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"
+      },
+      {
+        "title": "NixOS 26.11",
+        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+      },
+      {
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+      },
+      {
+        "title": "How Far Behind Are Open-Weight Models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+      }
+    ]
+  }
+}
