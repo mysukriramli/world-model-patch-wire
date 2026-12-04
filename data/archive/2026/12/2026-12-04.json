@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-04",
+    "generated_at_utc": "2026-12-04T11:41:28.632695+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Five dead in serious incident at Russian nuclear centre, officials say",
+        "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern."
+      },
+      {
+        "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns."
+      },
+      {
+        "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death."
+      },
+      {
+        "headline": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+        "summary": "There has been a backlash against extending the TV licence to cover streaming services."
+      },
+      {
+        "headline": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
+        "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicol\u00e1s Maduro."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 51087,
+        "24h_change": -3.0476539608094155
+      },
+      "ETH_USD": {
+        "price": 1565.59,
+        "24h_change": 2.8733873906997642
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "How I almost found the eMudhra d=4 Private Key",
+        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+      },
+      {
+        "title": "An OS with no threads: The Actor Model",
+        "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+      },
+      {
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      },
+      {
+        "title": "Avoiding embarrassment is getting expensive",
+        "url": "https://tornikeo.com/avoiding-embarrassment/"
+      },
+      {
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai"
+      }
+    ]
+  }
+}
