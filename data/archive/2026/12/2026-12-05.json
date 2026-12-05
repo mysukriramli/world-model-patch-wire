@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-05",
+    "generated_at_utc": "2026-12-05T04:46:05.056582+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+        "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
+      },
+      {
+        "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      },
+      {
+        "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+      },
+      {
+        "headline": "She spent millions on her ex-husband and his family - then they brutally killed her",
+        "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+      },
+      {
+        "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+        "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 44614,
+        "24h_change": -13.941786316224587
+      },
+      "ETH_USD": {
+        "price": 1404.36,
+        "24h_change": -11.139679866260153
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/"
+      },
+      {
+        "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+      },
+      {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html"
+      },
+      {
+        "title": "Tinybrowser: A browser running directly in the browser",
+        "url": "https://tinybrowser.ericc.ch/"
+      },
+      {
+        "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+      }
+    ]
+  }
+}
