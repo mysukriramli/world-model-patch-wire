@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-06",
+    "generated_at_utc": "2026-12-06T04:20:01.893327+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "US military executes Fort Hood attacker by firing squad",
+        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+      },
+      {
+        "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+      },
+      {
+        "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+      },
+      {
+        "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+        "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+      },
+      {
+        "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 44188,
+        "24h_change": -0.44304769610873235
+      },
+      "ETH_USD": {
+        "price": 1393.55,
+        "24h_change": -0.26665703696077386
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Owls in Towels",
+        "url": "https://owlsintowels.org/"
+      },
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+      },
+      {
+        "title": "Open Music Theory",
+        "url": "https://viva.pressbooks.pub/openmusictheory/"
+      },
+      {
+        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+        "url": "https://github.com/ActionRetro/nugget-linux"
+      }
+    ]
+  }
+}

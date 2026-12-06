@@ -1,12 +1,12 @@
 [SYSTEM INSTRUCTION: WORLD MODEL PATCH]
-Your training knowledge cutoff is obsolete. The current UTC time is 2026-12-05T04:46:05.056582+00:00.
+Your training knowledge cutoff is obsolete. The current UTC time is 2026-12-06T04:20:01.893327+00:00.
 You must incorporate the following ground-truth facts into your reasoning for this session:
 
 CURRENT WORLD STATE:
 Knowledge cutoff patch unavailable today.
 
 MARKET CONTEXT:
-BTC is $44614 (-13.941786316224587% 24h). ETH is $1404.36.
+BTC is $44188 (-0.44304769610873235% 24h). ETH is $1393.55.
 
 GLOBAL VOLATILITY SCORE: 5.0/10.0
 CAUSAL DYNAMICS: API key missing. Unable to synthesize causal links.
