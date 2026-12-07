@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-07",
+    "generated_at_utc": "2026-12-07T04:42:21.728785+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Eisenkot says he's ready to form Israeli government",
+        "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+      },
+      {
+        "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+        "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
+      },
+      {
+        "headline": "One year on from Bondi Beach shooting, Australia remembers",
+        "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
+      },
+      {
+        "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+        "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day."
+      },
+      {
+        "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 47280,
+        "24h_change": 7.0647833210004185
+      },
+      "ETH_USD": {
+        "price": 1469.52,
+        "24h_change": 5.406436822765001
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Anonymous Lean proof of resolution of singularities",
+        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+      },
+      {
+        "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "url": "https://chetaslua.github.io/pelican-ride/"
+      },
+      {
+        "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+        "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+      },
+      {
+        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+        "url": "https://www.cnas.org/publications/reports/sovereign-agents"
+      },
+      {
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+      }
+    ]
+  }
+}

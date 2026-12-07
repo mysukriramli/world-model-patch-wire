@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-06",
-    "generated_at_utc": "2026-12-06T04:20:01.893327+00:00",
+    "date": "2026-12-07",
+    "generated_at_utc": "2026-12-07T04:42:21.728785+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "US military executes Fort Hood attacker by firing squad",
-        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+        "headline": "Eisenkot says he's ready to form Israeli government",
+        "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
       },
       {
-        "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+        "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+        "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
       },
       {
-        "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-        "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+        "headline": "One year on from Bondi Beach shooting, Australia remembers",
+        "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
       },
       {
-        "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-        "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+        "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+        "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day."
       },
       {
-        "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+        "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 44188,
-        "24h_change": -0.44304769610873235
+        "price": 47280,
+        "24h_change": 7.0647833210004185
       },
       "ETH_USD": {
-        "price": 1393.55,
-        "24h_change": -0.26665703696077386
+        "price": 1469.52,
+        "24h_change": 5.406436822765001
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Owls in Towels",
-        "url": "https://owlsintowels.org/"
+        "title": "Anonymous Lean proof of resolution of singularities",
+        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
       },
       {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "url": "https://chetaslua.github.io/pelican-ride/"
       },
       {
-        "title": "The bitter lesson for agent memory",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+        "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
       },
       {
-        "title": "Open Music Theory",
-        "url": "https://viva.pressbooks.pub/openmusictheory/"
+        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+        "url": "https://www.cnas.org/publications/reports/sovereign-agents"
       },
       {
-        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-        "url": "https://github.com/ActionRetro/nugget-linux"
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
       }
     ]
   }
