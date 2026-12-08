@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-07",
-    "generated_at_utc": "2026-12-07T04:42:21.728785+00:00",
+    "date": "2026-12-08",
+    "generated_at_utc": "2026-12-08T08:40:45.384260+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Eisenkot says he's ready to form Israeli government",
-        "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+        "headline": "Germany facing watershed as far-right AfD nears real power for first time",
+        "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt."
       },
       {
-        "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
+        "headline": "Two years after Assad, optimism gives way to realism in Syria",
+        "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
       },
       {
-        "headline": "One year on from Bondi Beach shooting, Australia remembers",
-        "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
+        "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
       },
       {
-        "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-        "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day."
+        "headline": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+        "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress."
       },
       {
-        "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
-        "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
+        "headline": "North Koreans told to use app to donate for warships",
+        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 47280,
-        "24h_change": 7.0647833210004185
+        "price": 47464,
+        "24h_change": -1.930517827184951
       },
       "ETH_USD": {
-        "price": 1469.52,
-        "24h_change": 5.406436822765001
+        "price": 1437.91,
+        "24h_change": -4.209801914153517
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Anonymous Lean proof of resolution of singularities",
-        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
       },
       {
-        "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-        "url": "https://chetaslua.github.io/pelican-ride/"
+        "title": "Thank You HN: Six Years of Mathematics",
+        "url": "HN"
       },
       {
-        "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-        "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
       },
       {
-        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-        "url": "https://www.cnas.org/publications/reports/sovereign-agents"
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "url": "https://mrbruh.com/zoom/"
       },
       {
-        "title": "Making open-source models reliable research assistants for mathematicians",
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        "title": "Ask HN: Is learning a waste of time?",
+        "url": "HN"
       }
     ]
   }
