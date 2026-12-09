@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-08",
-    "generated_at_utc": "2026-12-08T08:40:45.384260+00:00",
+    "date": "2026-12-09",
+    "generated_at_utc": "2026-12-09T08:00:09.949176+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Germany facing watershed as far-right AfD nears real power for first time",
-        "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt."
+        "headline": "World on borrowed time with AI safety, Microsoft warns",
+        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
       },
       {
-        "headline": "Two years after Assad, optimism gives way to realism in Syria",
-        "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
+        "headline": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+        "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead."
       },
       {
-        "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+        "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
       },
       {
-        "headline": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-        "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress."
+        "headline": "Far right takes power in German state for first time since World War Two",
+        "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
       },
       {
-        "headline": "North Koreans told to use app to donate for warships",
-        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
+        "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+        "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 47464,
-        "24h_change": -1.930517827184951
+        "price": 48275,
+        "24h_change": 1.3752917423952733
       },
       "ETH_USD": {
-        "price": 1437.91,
-        "24h_change": -4.209801914153517
+        "price": 1439.03,
+        "24h_change": -0.1927862516214462
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+        "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal"
       },
       {
-        "title": "Thank You HN: Six Years of Mathematics",
-        "url": "HN"
+        "title": "The Intel 8087 chip: logarithm algorithms",
+        "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
       },
       {
-        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
       },
       {
-        "title": "Finding a zero-day RCE in Zoom's custom video codec",
-        "url": "https://mrbruh.com/zoom/"
+        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
       },
       {
-        "title": "Ask HN: Is learning a waste of time?",
-        "url": "HN"
+        "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
       }
     ]
   }

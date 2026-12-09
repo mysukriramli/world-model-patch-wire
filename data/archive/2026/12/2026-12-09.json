@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-09",
+    "generated_at_utc": "2026-12-09T08:00:09.949176+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "World on borrowed time with AI safety, Microsoft warns",
+        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+      },
+      {
+        "headline": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+        "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead."
+      },
+      {
+        "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+      },
+      {
+        "headline": "Far right takes power in German state for first time since World War Two",
+        "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
+      },
+      {
+        "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+        "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 48275,
+        "24h_change": 1.3752917423952733
+      },
+      "ETH_USD": {
+        "price": 1439.03,
+        "24h_change": -0.1927862516214462
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal"
+      },
+      {
+        "title": "The Intel 8087 chip: logarithm algorithms",
+        "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+      },
+      {
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      },
+      {
+        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+      },
+      {
+        "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+      }
+    ]
+  }
+}
