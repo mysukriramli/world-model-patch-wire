@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-10",
+    "generated_at_utc": "2026-12-10T11:36:03.634854+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
+      },
+      {
+        "headline": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
+        "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Ni\u00f1o stronger?"
+      },
+      {
+        "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+        "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
+      },
+      {
+        "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
+      },
+      {
+        "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+        "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 48170,
+        "24h_change": -1.122567392671534
+      },
+      "ETH_USD": {
+        "price": 1471.4,
+        "24h_change": 1.6211762658425843
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+      },
+      {
+        "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "url": "https://maccus.fr/en/theta-danish-social-network/"
+      },
+      {
+        "title": "Apple tests locking iPhone apps over missed device payments",
+        "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
+      },
+      {
+        "title": "Run iOS 27 as an App on Android",
+        "url": "https://github.com/tiann/iDroid"
+      },
+      {
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+      }
+    ]
+  }
+}

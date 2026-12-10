@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-09",
-    "generated_at_utc": "2026-12-09T08:00:09.949176+00:00",
+    "date": "2026-12-10",
+    "generated_at_utc": "2026-12-10T11:36:03.634854+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "World on borrowed time with AI safety, Microsoft warns",
-        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+        "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
       },
       {
-        "headline": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-        "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead."
+        "headline": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
+        "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Ni\u00f1o stronger?"
       },
       {
-        "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-        "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+        "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+        "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
       },
       {
-        "headline": "Far right takes power in German state for first time since World War Two",
-        "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
+        "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
       },
       {
-        "headline": "Iran in public shutdown over flu outbreak and gas shortages",
-        "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure."
+        "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+        "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 48275,
-        "24h_change": 1.3752917423952733
+        "price": 48170,
+        "24h_change": -1.122567392671534
       },
       "ETH_USD": {
-        "price": 1439.03,
-        "24h_change": -0.1927862516214462
+        "price": 1471.4,
+        "24h_change": 1.6211762658425843
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-        "url": "https://github.com/google/anneal"
+        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
       },
       {
-        "title": "The Intel 8087 chip: logarithm algorithms",
-        "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+        "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "url": "https://maccus.fr/en/theta-danish-social-network/"
       },
       {
-        "title": "Nano Banana 3",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        "title": "Apple tests locking iPhone apps over missed device payments",
+        "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
       },
       {
-        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+        "title": "Run iOS 27 as an App on Android",
+        "url": "https://github.com/tiann/iDroid"
       },
       {
-        "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/"
       }
     ]
   }
