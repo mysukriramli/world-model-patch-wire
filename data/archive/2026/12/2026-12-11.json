@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-11",
+    "generated_at_utc": "2026-12-11T12:21:50.322834+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+        "summary": "Officials say the explosion in central Kyiv is being classed as a \"terrorist act\" and the circumstances are under investigation."
+      },
+      {
+        "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+        "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
+      },
+      {
+        "headline": "Eritreans flee to the mountains as military call-up intensifies",
+        "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+      },
+      {
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
+      },
+      {
+        "headline": "Internet-famous monkey Punch dies aged one",
+        "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 46879,
+        "24h_change": -2.7839430243838743
+      },
+      "ETH_USD": {
+        "price": 1456.83,
+        "24h_change": -1.014535392601973
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Is your son an open source AI hacker?",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+      },
+      {
+        "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+        "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/"
+      },
+      {
+        "title": "DeepSeek weighs $250B IPO, filing by February",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+      },
+      {
+        "title": "Compromising Global Passport, Visa and Immigration Systems",
+        "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+      },
+      {
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658"
+      }
+    ]
+  }
+}

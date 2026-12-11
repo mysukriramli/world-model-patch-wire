@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-10",
-    "generated_at_utc": "2026-12-10T11:36:03.634854+00:00",
+    "date": "2026-12-11",
+    "generated_at_utc": "2026-12-11T12:21:50.322834+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-        "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
+        "headline": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+        "summary": "Officials say the explosion in central Kyiv is being classed as a \"terrorist act\" and the circumstances are under investigation."
       },
       {
-        "headline": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
-        "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Ni\u00f1o stronger?"
+        "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+        "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
       },
       {
-        "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-        "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
+        "headline": "Eritreans flee to the mountains as military call-up intensifies",
+        "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
       },
       {
-        "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-        "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
       },
       {
-        "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-        "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
+        "headline": "Internet-famous monkey Punch dies aged one",
+        "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 48170,
-        "24h_change": -1.122567392671534
+        "price": 46879,
+        "24h_change": -2.7839430243838743
       },
       "ETH_USD": {
-        "price": 1471.4,
-        "24h_change": 1.6211762658425843
+        "price": 1456.83,
+        "24h_change": -1.014535392601973
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+        "title": "Is your son an open source AI hacker?",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
       },
       {
-        "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-        "url": "https://maccus.fr/en/theta-danish-social-network/"
+        "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+        "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/"
       },
       {
-        "title": "Apple tests locking iPhone apps over missed device payments",
-        "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
+        "title": "DeepSeek weighs $250B IPO, filing by February",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
       },
       {
-        "title": "Run iOS 27 as an App on Android",
-        "url": "https://github.com/tiann/iDroid"
+        "title": "Compromising Global Passport, Visa and Immigration Systems",
+        "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
       },
       {
-        "title": "The internet needs new locks. Don't let NSA pick them",
-        "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658"
       }
     ]
   }
