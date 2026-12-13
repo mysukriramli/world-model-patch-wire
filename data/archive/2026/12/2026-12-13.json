@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-13",
+    "generated_at_utc": "2026-12-13T10:20:08.291661+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Volunteers give mattresses and food to those displaced by Serbian blast",
+        "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
+      },
+      {
+        "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "summary": "Three days of national mourning have been declared after the overnight explosion in Bari\u010d near Belgrade."
+      },
+      {
+        "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+      },
+      {
+        "headline": "500 applications and no luck: A top student's battle to find a job in China",
+        "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+      },
+      {
+        "headline": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 48036,
+        "24h_change": 0.8383870518732822
+      },
+      "ETH_USD": {
+        "price": 1483.79,
+        "24h_change": 1.5566363656684732
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Memory safe C and C++, checked at compile time",
+        "url": "https://safe-c-project.github.io/"
+      },
+      {
+        "title": "Ask HN: What are you optimistic about?",
+        "url": "HN"
+      },
+      {
+        "title": "I found re-used images in Alzheimer's papers",
+        "url": "https://science.caseyhandmer.com/alzheimers/"
+      },
+      {
+        "title": "The extended Riemann hypothesis",
+        "url": "https://math.mit.edu/~drew/erh/"
+      },
+      {
+        "title": "Ace Music V1 Flash: Local open weight text to song",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      }
+    ]
+  }
+}

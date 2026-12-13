@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-12",
-    "generated_at_utc": "2026-12-12T12:30:28.625045+00:00",
+    "date": "2026-12-13",
+    "generated_at_utc": "2026-12-13T10:20:08.291661+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-        "summary": "A number of people are dead and hundreds injured, local officials say."
+        "headline": "Volunteers give mattresses and food to those displaced by Serbian blast",
+        "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
       },
       {
-        "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-        "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+        "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "summary": "Three days of national mourning have been declared after the overnight explosion in Bari\u010d near Belgrade."
       },
       {
-        "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-        "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
+        "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
       },
       {
-        "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+        "headline": "500 applications and no luck: A top student's battle to find a job in China",
+        "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
       },
       {
-        "headline": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-        "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
+        "headline": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 47649,
-        "24h_change": 1.8202457172795363
+        "price": 48036,
+        "24h_change": 0.8383870518732822
       },
       "ETH_USD": {
-        "price": 1464.15,
-        "24h_change": 0.8085230869517112
+        "price": 1483.79,
+        "24h_change": 1.5566363656684732
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+        "title": "Memory safe C and C++, checked at compile time",
+        "url": "https://safe-c-project.github.io/"
       },
       {
-        "title": "GPT-6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        "title": "Ask HN: What are you optimistic about?",
+        "url": "HN"
       },
       {
-        "title": "Notes on the TRACE Act",
-        "url": "https://neilmacintyre.com/posts/trace-act/"
+        "title": "I found re-used images in Alzheimer's papers",
+        "url": "https://science.caseyhandmer.com/alzheimers/"
       },
       {
-        "title": "Show HN: Building a Peer to Peer \"Internet\"",
-        "url": "https://github.com/plainprince/pwb"
+        "title": "The extended Riemann hypothesis",
+        "url": "https://math.mit.edu/~drew/erh/"
       },
       {
-        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-        "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/"
+        "title": "Ace Music V1 Flash: Local open weight text to song",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
       }
     ]
   }
