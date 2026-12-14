@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-13",
-    "generated_at_utc": "2026-12-13T10:20:08.291661+00:00",
+    "date": "2026-12-14",
+    "generated_at_utc": "2026-12-14T11:02:35.525172+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Volunteers give mattresses and food to those displaced by Serbian blast",
-        "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
+        "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
       },
       {
-        "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-        "summary": "Three days of national mourning have been declared after the overnight explosion in Bari\u010d near Belgrade."
+        "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+        "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
       },
       {
-        "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-        "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+        "headline": "Burnham says he will call out Putin if he joins G20 via video",
+        "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
       },
       {
-        "headline": "500 applications and no luck: A top student's battle to find a job in China",
-        "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+        "headline": "Race to find survivors as dozens feared trapped in India coal mine",
+        "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal."
       },
       {
-        "headline": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
+        "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 48036,
-        "24h_change": 0.8383870518732822
+        "price": 46844,
+        "24h_change": -1.8709757365905437
       },
       "ETH_USD": {
-        "price": 1483.79,
-        "24h_change": 1.5566363656684732
+        "price": 1454.46,
+        "24h_change": -1.293616353066651
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Memory safe C and C++, checked at compile time",
-        "url": "https://safe-c-project.github.io/"
+        "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+        "url": "https://vurt.org/articles/leaving-canonical/"
       },
       {
-        "title": "Ask HN: What are you optimistic about?",
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "url": "https://gravitylinux.org/blog/m4-release/"
+      },
+      {
+        "title": "Loading the Dice in SQLite",
+        "url": "https://philipotoole.com/loading-the-dice-in-sqlite/"
+      },
+      {
+        "title": "Ask HN: What are you working on? (December 2026)",
         "url": "HN"
       },
       {
-        "title": "I found re-used images in Alzheimer's papers",
-        "url": "https://science.caseyhandmer.com/alzheimers/"
-      },
-      {
-        "title": "The extended Riemann hypothesis",
-        "url": "https://math.mit.edu/~drew/erh/"
-      },
-      {
-        "title": "Ace Music V1 Flash: Local open weight text to song",
-        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+        "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+        "url": "https://lasergrid.app/?from=rd-hn2"
       }
     ]
   }

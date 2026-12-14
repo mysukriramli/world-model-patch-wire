@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-14",
+    "generated_at_utc": "2026-12-14T11:02:35.525172+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
+      },
+      {
+        "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+        "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+      },
+      {
+        "headline": "Burnham says he will call out Putin if he joins G20 via video",
+        "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+      },
+      {
+        "headline": "Race to find survivors as dozens feared trapped in India coal mine",
+        "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal."
+      },
+      {
+        "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 46844,
+        "24h_change": -1.8709757365905437
+      },
+      "ETH_USD": {
+        "price": 1454.46,
+        "24h_change": -1.293616353066651
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+        "url": "https://vurt.org/articles/leaving-canonical/"
+      },
+      {
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "url": "https://gravitylinux.org/blog/m4-release/"
+      },
+      {
+        "title": "Loading the Dice in SQLite",
+        "url": "https://philipotoole.com/loading-the-dice-in-sqlite/"
+      },
+      {
+        "title": "Ask HN: What are you working on? (December 2026)",
+        "url": "HN"
+      },
+      {
+        "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+        "url": "https://lasergrid.app/?from=rd-hn2"
+      }
+    ]
+  }
+}
