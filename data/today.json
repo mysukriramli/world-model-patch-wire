@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-14",
-    "generated_at_utc": "2026-12-14T11:02:35.525172+00:00",
+    "date": "2026-12-15",
+    "generated_at_utc": "2026-12-15T17:04:44.531095+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-        "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
+        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
       },
       {
-        "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-        "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+        "headline": "What's at stake as Trump and Xi meet for the fourth time this year?",
+        "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
       },
       {
-        "headline": "Burnham says he will call out Putin if he joins G20 via video",
-        "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+        "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
       },
       {
-        "headline": "Race to find survivors as dozens feared trapped in India coal mine",
-        "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal."
+        "headline": "Oklahoma town reels after police force quits following violent traffic stop",
+        "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled."
       },
       {
-        "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
+        "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 46844,
-        "24h_change": -1.8709757365905437
+        "price": 44972,
+        "24h_change": -3.893412159833629
       },
       "ETH_USD": {
-        "price": 1454.46,
-        "24h_change": -1.293616353066651
+        "price": 1384.11,
+        "24h_change": -4.384121954114349
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
-        "url": "https://vurt.org/articles/leaving-canonical/"
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g"
       },
       {
-        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-        "url": "https://gravitylinux.org/blog/m4-release/"
+        "title": "Amazon is stealing your voice",
+        "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/"
       },
       {
-        "title": "Loading the Dice in SQLite",
-        "url": "https://philipotoole.com/loading-the-dice-in-sqlite/"
+        "title": "Principles of Loop Engineering",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/"
       },
       {
-        "title": "Ask HN: What are you working on? (December 2026)",
-        "url": "HN"
+        "title": "Perplexity: The Browser in the Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
       },
       {
-        "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-        "url": "https://lasergrid.app/?from=rd-hn2"
+        "title": "This Weight Does Not Spark Joy",
+        "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"
       }
     ]
   }
