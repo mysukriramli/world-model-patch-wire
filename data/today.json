@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-15",
-    "generated_at_utc": "2026-12-15T17:04:44.531095+00:00",
+    "date": "2026-12-16",
+    "generated_at_utc": "2026-12-16T10:20:06.035736+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,20 +12,20 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+        "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
       },
       {
-        "headline": "What's at stake as Trump and Xi meet for the fourth time this year?",
-        "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+        "headline": "G20 exposes rifts between Trump and allies on Russia",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
       },
       {
         "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
         "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
       },
       {
-        "headline": "Oklahoma town reels after police force quits following violent traffic stop",
-        "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled."
+        "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
       },
       {
         "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
@@ -34,34 +34,34 @@
     ],
     "markets": {
       "BTC_USD": {
-        "price": 44972,
-        "24h_change": -3.893412159833629
+        "price": 43969,
+        "24h_change": -2.4586827916352836
       },
       "ETH_USD": {
-        "price": 1384.11,
-        "24h_change": -4.384121954114349
+        "price": 1370.43,
+        "24h_change": -0.6474323378733452
       }
     },
     "tech_zeitgeist": [
+      {
+        "title": "Fiat EV for \u20ac9990",
+        "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore"
+      },
+      {
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+      },
       {
         "title": "Researcher releases iOS zero-day after no response from Apple",
         "url": "https://github.com/lostfnm/hotd0g"
       },
       {
-        "title": "Amazon is stealing your voice",
-        "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/"
+        "title": "AI attack tools are making margin calls on tech debt",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
       },
       {
-        "title": "Principles of Loop Engineering",
-        "url": "https://jonathannen.com/principles-of-loop-engineering/"
-      },
-      {
-        "title": "Perplexity: The Browser in the Agent API",
-        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
-      },
-      {
-        "title": "This Weight Does Not Spark Joy",
-        "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/"
       }
     ]
   }

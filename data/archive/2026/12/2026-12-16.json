@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-16",
+    "generated_at_utc": "2026-12-16T10:20:06.035736+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+      },
+      {
+        "headline": "G20 exposes rifts between Trump and allies on Russia",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      },
+      {
+        "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+      },
+      {
+        "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+      },
+      {
+        "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 43969,
+        "24h_change": -2.4586827916352836
+      },
+      "ETH_USD": {
+        "price": 1370.43,
+        "24h_change": -0.6474323378733452
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Fiat EV for \u20ac9990",
+        "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore"
+      },
+      {
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+      },
+      {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g"
+      },
+      {
+        "title": "AI attack tools are making margin calls on tech debt",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+      },
+      {
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/"
+      }
+    ]
+  }
+}
