@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-17",
+    "generated_at_utc": "2026-12-17T03:34:17.493192+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights."
+      },
+      {
+        "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+      },
+      {
+        "headline": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+        "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
+      },
+      {
+        "headline": "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her."
+      },
+      {
+        "headline": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 44844,
+        "24h_change": 0.28683559095244354
+      },
+      "ETH_USD": {
+        "price": 1393.35,
+        "24h_change": -0.4240426039558009
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "url": "HN"
+      },
+      {
+        "title": "The end of Anna's Archive",
+        "url": "https://annas-archive.gl/"
+      },
+      {
+        "title": "Own Your Phone",
+        "url": "https://www.ownyourphone.org/"
+      },
+      {
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      },
+      {
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+      }
+    ]
+  }
+}
