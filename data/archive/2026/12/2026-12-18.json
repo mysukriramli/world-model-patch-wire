@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-18",
+    "generated_at_utc": "2026-12-18T02:47:11.636815+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+      },
+      {
+        "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
+      },
+      {
+        "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+      },
+      {
+        "headline": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+      },
+      {
+        "headline": "Five countries first to receive cash from UN loss and damage climate fund",
+        "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 44331,
+        "24h_change": -1.1047695287335433
+      },
+      "ETH_USD": {
+        "price": 1416.33,
+        "24h_change": 1.8024376119274759
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/"
+      },
+      {
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+      },
+      {
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+      },
+      {
+        "title": "Mathocalypse Tracker",
+        "url": "https://defensesindepth.bio/mathocalypse-tracker/"
+      },
+      {
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "url": "https://opencode.ai/changelog/v2.6.0"
+      }
+    ]
+  }
+}
