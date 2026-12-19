@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-18",
-    "generated_at_utc": "2026-12-18T02:47:11.636815+00:00",
+    "date": "2026-12-19",
+    "generated_at_utc": "2026-12-19T02:44:01.517419+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
       },
       {
-        "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
+        "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
       },
       {
-        "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+        "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
       },
       {
-        "headline": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+        "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
       },
       {
-        "headline": "Five countries first to receive cash from UN loss and damage climate fund",
-        "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
+        "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+        "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 44331,
-        "24h_change": -1.1047695287335433
+        "price": 46889,
+        "24h_change": 5.699678078943692
       },
       "ETH_USD": {
-        "price": 1416.33,
-        "24h_change": 1.8024376119274759
+        "price": 1564.64,
+        "24h_change": 10.251041779592548
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Mistral 5 Nano and Flash",
-        "url": "https://mistral.ai/news/mistral-5/"
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
       },
       {
-        "title": "Bill C-22's passage is a generational mistake",
-        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+        "title": "Anna's Archive Torrent Swarm Triage",
+        "url": "https://project-elyx.github.io/ATor/"
       },
       {
-        "title": "Keycloak authentication bypass/account takeover vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+        "title": "Muse Glimmer 1.5",
+        "url": "https://dev.meta.ai/models/muse-glimmer"
       },
       {
-        "title": "Mathocalypse Tracker",
-        "url": "https://defensesindepth.bio/mathocalypse-tracker/"
+        "title": "Muse Video 2",
+        "url": "https://dev.meta.ai/models/muse-video"
       },
       {
-        "title": "Goodbye Electron: Native desktop and web on Rune",
-        "url": "https://opencode.ai/changelog/v2.6.0"
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
       }
     ]
   }
