@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-20",
+    "generated_at_utc": "2026-12-20T02:26:38.894250+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+      },
+      {
+        "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "summary": "The US Department of State says it will sell $7.8bn (\u00a36.1bn) in weapons to four allies."
+      },
+      {
+        "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+      },
+      {
+        "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+        "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
+      },
+      {
+        "headline": "US says thousands of Somali refugees could be deported",
+        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 46711,
+        "24h_change": -0.6290301002843596
+      },
+      "ETH_USD": {
+        "price": 1554.25,
+        "24h_change": -0.646134484315529
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Don't pay Claude API rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      },
+      {
+        "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+        "url": "HN"
+      },
+      {
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+      },
+      {
+        "title": "What code looks like when you're blind",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html"
+      },
+      {
+        "title": "City Wikis could make the internet kinda fun again",
+        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
+      }
+    ]
+  }
+}
