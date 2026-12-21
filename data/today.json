@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-20",
-    "generated_at_utc": "2026-12-20T02:26:38.894250+00:00",
+    "date": "2026-12-21",
+    "generated_at_utc": "2026-12-21T02:43:54.466606+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
       },
       {
-        "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-        "summary": "The US Department of State says it will sell $7.8bn (\u00a36.1bn) in weapons to four allies."
+        "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
       },
       {
-        "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+        "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
       },
       {
-        "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-        "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
+        "headline": "Serbia seeks international help to investigate factory explosion",
+        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
       },
       {
-        "headline": "US says thousands of Somali refugees could be deported",
-        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+        "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
+        "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 46711,
-        "24h_change": -0.6290301002843596
+        "price": 45876,
+        "24h_change": -1.6306512159972493
       },
       "ETH_USD": {
-        "price": 1554.25,
-        "24h_change": -0.646134484315529
+        "price": 1507.85,
+        "24h_change": -2.7065865349506626
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Don't pay Claude API rates",
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        "title": "Goodbye, Anthropic",
+        "url": "https://verne.sh/goodbye-anthropic/"
       },
       {
-        "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-        "url": "HN"
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
       },
       {
-        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
       },
       {
-        "title": "What code looks like when you're blind",
-        "url": "https://quin.fyi/posts/what-code-looks-like.html"
+        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
       },
       {
-        "title": "City Wikis could make the internet kinda fun again",
-        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
+        "title": "Mistral 5 Architecture Notes",
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
       }
     ]
   }

@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-21",
+    "generated_at_utc": "2026-12-21T02:43:54.466606+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+      },
+      {
+        "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      },
+      {
+        "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      },
+      {
+        "headline": "Serbia seeks international help to investigate factory explosion",
+        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+      },
+      {
+        "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
+        "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 45876,
+        "24h_change": -1.6306512159972493
+      },
+      "ETH_USD": {
+        "price": 1507.85,
+        "24h_change": -2.7065865349506626
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Goodbye, Anthropic",
+        "url": "https://verne.sh/goodbye-anthropic/"
+      },
+      {
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      },
+      {
+        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+      },
+      {
+        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+      },
+      {
+        "title": "Mistral 5 Architecture Notes",
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+      }
+    ]
+  }
+}
