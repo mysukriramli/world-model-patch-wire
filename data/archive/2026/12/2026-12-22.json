@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-22",
+    "generated_at_utc": "2026-12-22T04:23:51.582017+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+      },
+      {
+        "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
+      },
+      {
+        "headline": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+      },
+      {
+        "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+      },
+      {
+        "headline": "Two polar bears killed in Iceland after rare sighting in country",
+        "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 45801,
+        "24h_change": 0.7131327214488771
+      },
+      "ETH_USD": {
+        "price": 1504.0,
+        "24h_change": -0.11299896436753994
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "\"I can't give you that tokenizer\"",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+      },
+      {
+        "title": "Kimi K3.2 Flash",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      },
+      {
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+      },
+      {
+        "title": "Sitting Congress members have ties to Anthropic",
+        "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
+      },
+      {
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ]
+  }
+}

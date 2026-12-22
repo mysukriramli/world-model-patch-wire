@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-21",
-    "generated_at_utc": "2026-12-21T02:43:54.466606+00:00",
+    "date": "2026-12-22",
+    "generated_at_utc": "2026-12-22T04:23:51.582017+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+        "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
       },
       {
-        "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
       },
       {
-        "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        "headline": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
       },
       {
-        "headline": "Serbia seeks international help to investigate factory explosion",
-        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
       },
       {
-        "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim."
+        "headline": "Two polar bears killed in Iceland after rare sighting in country",
+        "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 45876,
-        "24h_change": -1.6306512159972493
+        "price": 45801,
+        "24h_change": 0.7131327214488771
       },
       "ETH_USD": {
-        "price": 1507.85,
-        "24h_change": -2.7065865349506626
+        "price": 1504.0,
+        "24h_change": -0.11299896436753994
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Goodbye, Anthropic",
-        "url": "https://verne.sh/goodbye-anthropic/"
+        "title": "\"I can't give you that tokenizer\"",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
       },
       {
-        "title": "I got a live feed of everyone's Gemini chat titles",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        "title": "Kimi K3.2 Flash",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
       },
       {
-        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
       },
       {
-        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+        "title": "Sitting Congress members have ties to Anthropic",
+        "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
       },
       {
-        "title": "Mistral 5 Architecture Notes",
-        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
       }
     ]
   }
