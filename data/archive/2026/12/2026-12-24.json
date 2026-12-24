@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-24",
+    "generated_at_utc": "2026-12-24T03:44:32.783405+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+      },
+      {
+        "headline": "US and China agree to extend trade truce by six months",
+        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+      },
+      {
+        "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      },
+      {
+        "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+        "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+      },
+      {
+        "headline": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+        "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 46982,
+        "24h_change": -0.03806344034657925
+      },
+      "ETH_USD": {
+        "price": 1525.35,
+        "24h_change": 0.6633869561849977
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+      },
+      {
+        "title": "We are entering the software singularity",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+      },
+      {
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/"
+      },
+      {
+        "title": "I Stand with ASML",
+        "url": "https://lithowar.com/stand-with-asml/"
+      },
+      {
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+      }
+    ]
+  }
+}
