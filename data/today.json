@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-24",
-    "generated_at_utc": "2026-12-24T03:44:32.783405+00:00",
+    "date": "2026-12-25",
+    "generated_at_utc": "2026-12-25T03:27:21.478237+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,47 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+        "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
       },
       {
-        "headline": "US and China agree to extend trade truce by six months",
-        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+        "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
       },
       {
-        "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-        "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+        "headline": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
       },
       {
-        "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+        "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
       },
       {
-        "headline": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-        "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
+        "headline": "Demand for cash jumps in Canada after cyber-attack warning",
+        "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
       }
     ],
-    "markets": {
-      "BTC_USD": {
-        "price": 46982,
-        "24h_change": -0.03806344034657925
-      },
-      "ETH_USD": {
-        "price": 1525.35,
-        "24h_change": 0.6633869561849977
-      }
-    },
+    "markets": {},
     "tech_zeitgeist": [
       {
-        "title": "A Sonnet for Another Machine",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
       },
       {
-        "title": "We are entering the software singularity",
-        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+        "title": "Getting Started with Open Models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
       },
       {
-        "title": "Shellvetica",
-        "url": "https://eieio.games/shellvetica/"
+        "title": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/"
       },
       {
-        "title": "I Stand with ASML",
-        "url": "https://lithowar.com/stand-with-asml/"
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
       },
       {
-        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-        "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop"
       }
     ]
   }

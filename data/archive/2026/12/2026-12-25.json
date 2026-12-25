@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "date": "2026-12-25",
+    "generated_at_utc": "2026-12-25T03:27:21.478237+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
+      },
+      {
+        "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+      },
+      {
+        "headline": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+      },
+      {
+        "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+      },
+      {
+        "headline": "Demand for cash jumps in Canada after cyber-attack warning",
+        "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
+      }
+    ],
+    "markets": {},
+    "tech_zeitgeist": [
+      {
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      },
+      {
+        "title": "Getting Started with Open Models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      },
+      {
+        "title": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/"
+      },
+      {
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      {
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop"
+      }
+    ]
+  }
+}
