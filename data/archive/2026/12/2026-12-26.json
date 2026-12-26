@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-26",
+    "generated_at_utc": "2026-12-26T03:25:44.867236+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+      },
+      {
+        "headline": "China warns of global economic chaos over US chip law",
+        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      },
+      {
+        "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+      },
+      {
+        "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+      },
+      {
+        "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 49462,
+        "24h_change": 0.23766910865181926
+      },
+      "ETH_USD": {
+        "price": 1571.83,
+        "24h_change": 0.49821159556819283
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0/"
+      },
+      {
+        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "url": "HN"
+      },
+      {
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+      },
+      {
+        "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "title": "Inference Cooperative",
+        "url": "https://docs.inference.coop/"
+      }
+    ]
+  }
+}
