@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-27",
+    "generated_at_utc": "2026-12-27T02:54:24.099040+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      },
+      {
+        "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+      },
+      {
+        "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+      },
+      {
+        "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+      },
+      {
+        "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 49222,
+        "24h_change": -0.5715659644683652
+      },
+      "ETH_USD": {
+        "price": 1576.8,
+        "24h_change": 0.18799959503309543
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      },
+      {
+        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+      },
+      {
+        "title": "Nvidia GPUs and foundation models are obsolete",
+        "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/"
+      },
+      {
+        "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+        "url": "https://ukpirateradio.co.uk/"
+      },
+      {
+        "title": "Tell HN: Everyone is building something and no one is using anything",
+        "url": "HN"
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-26",
-    "generated_at_utc": "2026-12-26T03:25:44.867236+00:00",
+    "date": "2026-12-27",
+    "generated_at_utc": "2026-12-27T02:54:24.099040+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-        "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+        "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
       },
       {
-        "headline": "China warns of global economic chaos over US chip law",
-        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+        "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
       },
       {
-        "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
-        "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+        "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
       },
       {
-        "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-        "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+        "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
       },
       {
-        "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+        "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 49462,
-        "24h_change": 0.23766910865181926
+        "price": 49222,
+        "24h_change": -0.5715659644683652
       },
       "ETH_USD": {
-        "price": 1571.83,
-        "24h_change": 0.49821159556819283
+        "price": 1576.8,
+        "24h_change": 0.18799959503309543
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Freenet 1.0",
-        "url": "https://freenet.org/about/news/freenet-1-0/"
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
       },
       {
-        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+      },
+      {
+        "title": "Nvidia GPUs and foundation models are obsolete",
+        "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/"
+      },
+      {
+        "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+        "url": "https://ukpirateradio.co.uk/"
+      },
+      {
+        "title": "Tell HN: Everyone is building something and no one is using anything",
         "url": "HN"
-      },
-      {
-        "title": "Evil Attractor States in LLMs",
-        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
-      },
-      {
-        "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
-      },
-      {
-        "title": "Inference Cooperative",
-        "url": "https://docs.inference.coop/"
       }
     ]
   }
