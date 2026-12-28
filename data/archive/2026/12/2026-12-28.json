@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-28",
+    "generated_at_utc": "2026-12-28T03:27:05.722779+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+      },
+      {
+        "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      },
+      {
+        "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+      },
+      {
+        "headline": "Serbia's student-led movement declares victory in presidential election",
+        "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+      },
+      {
+        "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+        "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 48547,
+        "24h_change": -1.3643880397868737
+      },
+      "ETH_USD": {
+        "price": 1559.57,
+        "24h_change": -1.0783336373770083
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/"
+      },
+      {
+        "title": "Pulling up the ladder, locking down the future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+      },
+      {
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community"
+      },
+      {
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/"
+      },
+      {
+        "title": "AI in 2050: Three obsessions and a utopia",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+      }
+    ]
+  }
+}

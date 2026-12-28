@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-27",
-    "generated_at_utc": "2026-12-27T02:54:24.099040+00:00",
+    "date": "2026-12-28",
+    "generated_at_utc": "2026-12-28T03:27:05.722779+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
-        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
       },
       {
-        "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+        "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
       },
       {
-        "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+        "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
       },
       {
-        "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+        "headline": "Serbia's student-led movement declares victory in presidential election",
+        "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA."
       },
       {
-        "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+        "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+        "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 49222,
-        "24h_change": -0.5715659644683652
+        "price": 48547,
+        "24h_change": -1.3643880397868737
       },
       "ETH_USD": {
-        "price": 1576.8,
-        "24h_change": 0.18799959503309543
+        "price": 1559.57,
+        "24h_change": -1.0783336373770083
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/"
       },
       {
-        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+        "title": "Pulling up the ladder, locking down the future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
       },
       {
-        "title": "Nvidia GPUs and foundation models are obsolete",
-        "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/"
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community"
       },
       {
-        "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
-        "url": "https://ukpirateradio.co.uk/"
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/"
       },
       {
-        "title": "Tell HN: Everyone is building something and no one is using anything",
-        "url": "HN"
+        "title": "AI in 2050: Three obsessions and a utopia",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
       }
     ]
   }
