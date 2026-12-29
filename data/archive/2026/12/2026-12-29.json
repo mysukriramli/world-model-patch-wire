@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-29",
+    "generated_at_utc": "2026-12-29T04:59:38.109532+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "summary": "Hasina\u2019s failed homecoming exposes India\u2019s risky bet on the Awami League and strains ties with Dhaka."
+      },
+      {
+        "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+      },
+      {
+        "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      },
+      {
+        "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+      },
+      {
+        "headline": "Serbia's student-led movement declares victory in presidential election",
+        "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 49207,
+        "24h_change": 1.8803321056307067
+      },
+      "ETH_USD": {
+        "price": 1581.74,
+        "24h_change": 1.59613797374057
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      },
+      {
+        "title": "Humane",
+        "url": "https://www.yanirnulman.com/humane"
+      },
+      {
+        "title": "A rare look inside the shuttered San Francisco Centre mall",
+        "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
+      },
+      {
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation"
+      },
+      {
+        "title": "What will enter the public domain in 2027?",
+        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+      }
+    ]
+  }
+}
