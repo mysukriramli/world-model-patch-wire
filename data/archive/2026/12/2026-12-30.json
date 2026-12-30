@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-30",
+    "generated_at_utc": "2026-12-30T03:47:57.290818+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike."
+      },
+      {
+        "headline": "Cuba backlash puts distance between US and European allies",
+        "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
+      },
+      {
+        "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
+        "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+      },
+      {
+        "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+        "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+      },
+      {
+        "headline": "Adoption rights campaigner Philomena Lee dies aged 93",
+        "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 48092,
+        "24h_change": -2.0550375001401755
+      },
+      "ETH_USD": {
+        "price": 1543.29,
+        "24h_change": -2.496833852791993
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+      },
+      {
+        "title": "Ask HN: Best short but information dense books?",
+        "url": "HN"
+      },
+      {
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+      },
+      {
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+      }
+    ]
+  }
+}
