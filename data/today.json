@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-30",
-    "generated_at_utc": "2026-12-30T03:47:57.290818+00:00",
+    "date": "2026-12-31",
+    "generated_at_utc": "2026-12-31T03:55:08.055799+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-        "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike."
+        "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
       },
       {
-        "headline": "Cuba backlash puts distance between US and European allies",
-        "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
+        "headline": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+        "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
       },
       {
-        "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
-        "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+        "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+        "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base."
       },
       {
-        "headline": "Google says cutting-edge AI code stolen in Christmas hack",
-        "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+        "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems."
       },
       {
-        "headline": "Adoption rights campaigner Philomena Lee dies aged 93",
-        "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena."
+        "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 48092,
-        "24h_change": -2.0550375001401755
+        "price": 51044,
+        "24h_change": 6.5610054582139306
       },
       "ETH_USD": {
-        "price": 1543.29,
-        "24h_change": -2.496833852791993
+        "price": 1643.82,
+        "24h_change": 6.830533581894932
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions"
       },
       {
-        "title": "Ask HN: Best short but information dense books?",
-        "url": "HN"
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/"
       },
       {
-        "title": "Happy 17th Birthday to Krebsonsecurity.com",
-        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms/"
       },
       {
-        "title": "Unauthorized exfiltration from a testing environment",
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        "title": "Vegetables are now half as nutritious than 60 years ago",
+        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
       },
       {
-        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/"
       }
     ]
   }

@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2026-12-31",
+    "generated_at_utc": "2026-12-31T03:55:08.055799+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+      },
+      {
+        "headline": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+        "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+      },
+      {
+        "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+        "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base."
+      },
+      {
+        "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+      },
+      {
+        "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 51044,
+        "24h_change": 6.5610054582139306
+      },
+      "ETH_USD": {
+        "price": 1643.82,
+        "24h_change": 6.830533581894932
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions"
+      },
+      {
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/"
+      },
+      {
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms/"
+      },
+      {
+        "title": "Vegetables are now half as nutritious than 60 years ago",
+        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+      },
+      {
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/"
+      }
+    ]
+  }
+}
