@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "date": "2026-12-31",
-    "generated_at_utc": "2026-12-31T03:55:08.055799+00:00",
+    "date": "2027-01-01",
+    "generated_at_utc": "2027-01-01T04:06:12.388174+00:00",
     "world_volatility_score": 5.0,
     "schema_version": "1.0.0"
   },
@@ -12,56 +12,56 @@
   "raw_data": {
     "geopolitics": [
       {
-        "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-        "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+        "headline": "At least 60 dead after avalanche buries Kashmir village",
+        "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
       },
       {
-        "headline": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-        "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+        "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
       },
       {
-        "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-        "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base."
+        "headline": "'The toughest year for Cubans' - BBC reports from Havana",
+        "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
       },
       {
-        "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-        "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+        "headline": "Trump says US working to get stranded Americans out of Cuba",
+        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
       },
       {
-        "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-        "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+        "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
       }
     ],
     "markets": {
       "BTC_USD": {
-        "price": 51044,
-        "24h_change": 6.5610054582139306
+        "price": 49178,
+        "24h_change": -3.983146638597251
       },
       "ETH_USD": {
-        "price": 1643.82,
-        "24h_change": 6.830533581894932
+        "price": 1591.48,
+        "24h_change": -3.293067540731532
       }
     },
     "tech_zeitgeist": [
       {
-        "title": "NIST \u2013 Cryptographic Algorithm Transitions",
-        "url": "https://csrc.nist.gov/projects/crypto-transitions"
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base"
       },
       {
-        "title": "Ladybird is now available for Windows",
-        "url": "https://ladybird.org/posts/windows-alpha/"
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
       },
       {
-        "title": "How LLMs work, an intuitive and visual guide",
-        "url": "https://www.jonathanlhuang.com/llms/"
+        "title": "The $25B Eigenvector (2006) [pdf]",
+        "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
       },
       {
-        "title": "Vegetables are now half as nutritious than 60 years ago",
-        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+        "title": "Open Problems in History",
+        "url": "https://historyproblems.com/about"
       },
       {
-        "title": "Computer, Please",
-        "url": "https://computerplease.dev/"
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+        "url": "HN"
       }
     ]
   }
