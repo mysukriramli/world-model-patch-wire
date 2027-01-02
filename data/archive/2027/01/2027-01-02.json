@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "date": "2027-01-02",
+    "generated_at_utc": "2027-01-02T03:44:11.215268+00:00",
+    "world_volatility_score": 5.0,
+    "schema_version": "1.0.0"
+  },
+  "synthesis": {
+    "causal_analysis": "API key missing. Unable to synthesize causal links.",
+    "compressed_system_prompt": "Knowledge cutoff patch unavailable today."
+  },
+  "raw_data": {
+    "geopolitics": [
+      {
+        "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+      },
+      {
+        "headline": "Inside Havana shipyard targeted by US strikes",
+        "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+      },
+      {
+        "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+      },
+      {
+        "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+      },
+      {
+        "headline": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+      }
+    ],
+    "markets": {
+      "BTC_USD": {
+        "price": 47291,
+        "24h_change": -3.917816033638678
+      },
+      "ETH_USD": {
+        "price": 1545.74,
+        "24h_change": -2.8244080777142013
+      }
+    },
+    "tech_zeitgeist": [
+      {
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "url": "HN"
+      },
+      {
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+      },
+      {
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/"
+      },
+      {
+        "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://ooopsie.dev/"
+      },
+      {
+        "title": "Vim flaw allows Linux, macOS command execution when opening files",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+      }
+    ]
+  }
+}
